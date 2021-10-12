@@ -1,0 +1,19 @@
+{
+  "name": "trailforge",
+  "version": "0.1.0",
+  "description": "A solo utility to sketch project ideas with randomness and context.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "eslint src",
+    "test": "node src/idea-sampler.js"
+  },
+  "keywords": [
+    "ideas",
+    "cli",
+    "project-tracker",
+    "solo"
+  ],
+  "author": "jamiewright0",
+  "license": "MIT"
+}
