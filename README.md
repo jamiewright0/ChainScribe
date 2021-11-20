@@ -19,3 +19,25 @@ TrailForge is a hobbyist CLI/web utility that riffs on the art of capturing micr
 - flesh out the CLI with interactive prompts
 - implement idea storage + retrieval
 - wire up the preview generator
+- Add a randomness module to keep the feed playful
+- Document the sample workflow below
+
+## Usage
+
+Capture a new idea with contextual tags and optional notes:
+
+```
+trailforge capture MorningGlitch #daily #sideproject sketch texture & idea mix
+```
+
+List captured ideas:
+
+```
+trailforge list
+```
+
+Generate a prompt for the quick preview:
+
+```
+trailforge inspire
+```
