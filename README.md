@@ -32,7 +32,7 @@ trailforge capture MorningGlitch #daily #sideproject sketch texture & idea mix
 
 List captured ideas:
 
-```
+``` 
 trailforge list
 ```
 
@@ -41,3 +41,5 @@ Generate a prompt for the quick preview:
 ```
 trailforge inspire
 ```
+
+You can peek at the faux board snapshot through `src/project-board.js` and run the quick `tests/capture.test.js` script to keep the idea store honest.
